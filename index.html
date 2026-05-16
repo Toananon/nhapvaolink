@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>SECURITY BREACH</title>
+
+<style>
+
+body{
+
+    background-image:
+    linear-gradient(
+    rgba(0,0,0,0.75),
+    rgba(0,0,0,0.75)
+    ),
+    url("hacker.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    color:lime;
+    font-family:Consolas;
+
+    overflow:hidden;
+    padding:20px;
+}
+
+#terminal{
+
+    white-space:pre-line;
+    font-size:22px;
+
+    text-shadow:
+    0 0 5px lime,
+    0 0 10px lime;
+}
+
+.warning{
+
+    color:red;
+
+    font-size:45px;
+
+    text-align:center;
+
+    margin-top:40px;
+
+    text-shadow:
+    0 0 10px red,
+    0 0 20px red;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="terminal"></div>
+
+<div class="warning" id="final"></div>
+
+<script>
+
+const lines = [
+
+"[SYSTEM] Initializing access...",
+"[SYSTEM] Scanning device...",
+"[SYSTEM] Accessing private files...",
+"[WARNING] Firewall bypassed",
+"[WARNING] Camera access granted",
+"[WARNING] Microphone access granted",
+"[SYSTEM] Downloading data...",
+"[SYSTEM] Encrypting files...",
+"[SYSTEM] Upload complete"
+
+];
+
+let i = 0;
+
+const terminal =
+document.getElementById("terminal");
+
+function typeLine(){
+
+    if(i < lines.length){
+
+        terminal.innerHTML +=
+        lines[i] + "\n";
+
+        i++;
+
+        setTimeout(typeLine, 1000);
+
+    }
+
+    else{
+
+        document.getElementById("final")
+        .innerHTML =
+
+        "⚠ MÁY BẠN ĐÃ BỊ XÂM NHẬP BỞI TViet ⚠<br><br>Không muốn lộ… thì gửi TViet 100 cá :))))";
+
+    }
+
+}
+
+typeLine();
+
+</script>
+
+</body>
+
+</html>
